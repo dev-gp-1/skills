@@ -56,6 +56,9 @@ Check in order and stop at the first failure:
 7. Synchronization, crops, tracking, geometry, and application state.
 8. Requested file, MQTT, API, UI, terminal, or other final output.
 
+For an OAK App that stays stopped after its process was signaled, or a helper that fails because
+`ffmpeg` is missing, read `references/oak-app-lifecycle-notes.md`.
+
 If the device path is unverified, use `luxonis-device-setup`. To capture or replay a
 holistic recording, use `luxonis-record`. For claims about live frames, detections, depth,
 crops, tracks, or structured pipeline messages, use `luxonis-inspect`. Verify external
